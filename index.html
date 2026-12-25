@@ -545,5 +545,10 @@ main { position: relative; }
   }, 100);
 })();
 </script>
+<style>
+#ver { position: fixed; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 21; font-size: 0.75rem; letter-spacing: 0.1em; color: #66736c; pointer-events: none; }
+#rift.on ~ #ver { display: none; }
+</style>
+<div id="ver" aria-hidden="true">v2</div>
 </body>
 </html>
